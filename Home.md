@@ -1,6 +1,4 @@
-Welcome to the todo-list-app wiki!
-
-# **todos**
+# Welcome to the todo-list-app wiki!
 
 ## 1.Cadre du projet	
 
